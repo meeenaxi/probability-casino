@@ -42,7 +42,7 @@ export function Welcome() {
             ))}
           </div>
           <h1 className="font-display text-5xl font-bold leading-none sm:text-6xl">
-            <span className="candy-text">Probability</span>
+            <span className="text-gold-400">Probability</span>
             <br />
             <span className="text-white">Casino</span>
           </h1>

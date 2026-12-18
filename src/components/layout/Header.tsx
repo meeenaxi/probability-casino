@@ -16,13 +16,13 @@ import { Button, Modal, cx } from '../ui/primitives'
 import { Logo } from '../ui/Logo'
 import { isMuted, onMuteChange, setMuted, sfx } from '../../lib/sound'
 
-const NAV: Array<{ v: View; label: string; emoji: string }> = [
-  { v: 'lobby', label: 'Lobby', emoji: '🎪' },
-  { v: 'lab', label: 'Probability Lab', emoji: '🧪' },
-  { v: 'dealer', label: 'The Mathematician', emoji: '🤖' },
-  { v: 'leaderboard', label: 'Leaderboard', emoji: '🏆' },
-  { v: 'stats', label: 'My Stats', emoji: '📊' },
-  { v: 'rules', label: 'How to Play', emoji: '📖' },
+const NAV: Array<{ v: View; label: string }> = [
+  { v: 'lobby', label: 'Lobby' },
+  { v: 'lab', label: 'Probability Lab' },
+  { v: 'dealer', label: 'The Mathematician' },
+  { v: 'leaderboard', label: 'Leaderboard' },
+  { v: 'stats', label: 'My Stats' },
+  { v: 'rules', label: 'How to Play' },
 ]
 
 export function Header({ nav }: { nav: Nav }) {
@@ -58,18 +58,18 @@ export function Header({ nav }: { nav: Nav }) {
 
           {/* desktop nav */}
           <nav className="mx-2 hidden flex-1 items-center gap-1 lg:flex">
-            {NAV.map(({ v, label, emoji }) => (
+            {NAV.map(({ v, label }) => (
               <button
                 key={v}
                 onClick={() => { sfx('click'); nav.go(v) }}
                 className={cx(
-                  'flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold transition-colors',
+                  'flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-2 text-sm font-semibold transition-colors xl:px-3',
                   nav.view === v
                     ? 'bg-gold-600/15 text-gold-300'
                     : 'text-white/60 hover:bg-white/5 hover:text-white',
                 )}
               >
-                <span className="text-base">{emoji}</span> {label}
+                {label}
               </button>
             ))}
           </nav>
@@ -135,7 +135,7 @@ export function Header({ nav }: { nav: Nav }) {
             >
               <div className="mx-auto max-w-6xl px-3 py-3 sm:px-5">
                 <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-3 lg:hidden">
-                  {NAV.map(({ v, label, emoji }) => (
+                  {NAV.map(({ v, label }) => (
                     <button
                       key={v}
                       onClick={() => {
@@ -149,7 +149,7 @@ export function Header({ nav }: { nav: Nav }) {
                           : 'bg-white/5 text-white/70',
                       )}
                     >
-                      <span className="text-lg">{emoji}</span> {label}
+                      {label}
                     </button>
                   ))}
                 </div>

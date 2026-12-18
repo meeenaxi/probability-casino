@@ -1,4 +1,4 @@
-export type GameId = 'montyhall' | 'roulette' | 'dice' | 'cards' | 'slots' | 'plinko' | 'lottery'
+export type GameId = 'montyhall' | 'roulette' | 'dice' | 'cards' | 'slots' | 'plinko' | 'lottery' | 'blackjack'
 
 export type Outcome = 'win' | 'loss' | 'push'
 

@@ -29,6 +29,7 @@ const GAME_NAMES: Record<string, string> = {
   slots: 'the slot machine',
   plinko: 'Plinko',
   lottery: 'the Lottery',
+  blackjack: 'Blackjack',
   challenge: 'a challenge',
 }
 

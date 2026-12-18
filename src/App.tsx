@@ -19,6 +19,7 @@ import { Cards } from './components/games/cards/Cards'
 import { Slots } from './components/games/slots/Slots'
 import { Plinko } from './components/games/plinko/Plinko'
 import { Lottery } from './components/games/lottery/Lottery'
+import { Blackjack } from './components/games/blackjack/Blackjack'
 import { ProbabilityLab } from './components/lab/ProbabilityLab'
 import { Mathematician } from './components/dealer/Mathematician'
 
@@ -62,6 +63,7 @@ export default function App() {
         {view === 'slots' && <Slots nav={nav} />}
         {view === 'plinko' && <Plinko nav={nav} />}
         {view === 'lottery' && <Lottery nav={nav} />}
+        {view === 'blackjack' && <Blackjack nav={nav} />}
         {view === 'lab' && <ProbabilityLab nav={nav} />}
         {view === 'dealer' && <Mathematician nav={nav} />}
         {view === 'leaderboard' && <LeaderboardPage nav={nav} />}

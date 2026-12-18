@@ -99,6 +99,20 @@ export const GAMES: GameMeta[] = [
     emoji: '🎟️',
     stall: 7,
   },
+  {
+    id: 'blackjack',
+    name: 'Blackjack',
+    tagline: 'The only table where your choices change the odds.',
+    description:
+      'Hit, stand or double against the dealer. See your live bust chance and compare your instincts with the maths.',
+    minBet: 50,
+    maxBet: 5000,
+    difficulty: 'Medium',
+    edgeLabel: 'House edge ≈ 1% with best play',
+    accent: '#3ea37b',
+    emoji: '♠️',
+    stall: 8,
+  },
 ]
 
 export const PROBABILITY_FACTS: string[] = [

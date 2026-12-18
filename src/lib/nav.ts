@@ -7,6 +7,7 @@ export type View =
   | 'slots'
   | 'plinko'
   | 'lottery'
+  | 'blackjack'
   | 'lab'
   | 'dealer'
   | 'leaderboard'

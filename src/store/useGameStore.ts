@@ -18,7 +18,7 @@ const STARTING_BALANCE = (() => {
 
 export const STARTING = STARTING_BALANCE
 
-const GAME_IDS: GameId[] = ['montyhall', 'roulette', 'dice', 'cards', 'slots', 'plinko', 'lottery']
+const GAME_IDS: GameId[] = ['montyhall', 'roulette', 'dice', 'cards', 'slots', 'plinko', 'lottery', 'blackjack']
 
 function emptyPerGame(): Record<GameId, PerGameStat> {
   return GAME_IDS.reduce(
@@ -257,8 +257,8 @@ export const useGameStore = create<GameState>()(
     }),
     {
       name: 'probability-casino-v1',
-      version: 2,
-      // v1 saves have no plinko/lottery stats: fill them in so nothing crashes.
+      version: 3,
+      // older saves lack stats for newer games (plinko, lottery, blackjack): fill them in so nothing crashes.
       migrate: (persisted: unknown) => {
         const p = persisted as Partial<GameState> | undefined
         if (p?.stats) p.stats.perGame = { ...emptyPerGame(), ...p.stats.perGame }

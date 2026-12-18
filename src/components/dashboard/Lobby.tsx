@@ -58,7 +58,7 @@ export function Lobby({ nav }: { nav: Nav }) {
             <Lightbulb size={12} /> Welcome back, {nickname}
           </Pill>
           <h1 className="font-display text-3xl font-bold leading-tight text-white sm:text-5xl">
-            Welcome to <span className="candy-text">Probability Casino</span> 🎰
+            Welcome to <span className="text-gold-400">Probability</span> Casino
           </h1>
           <p className="mt-3 font-display text-lg italic text-white/70">
             Your luck is random. Your decisions are mathematical.
